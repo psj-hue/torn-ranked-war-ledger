@@ -23,7 +23,7 @@ No external servers. No tracking. No spreadsheets required. Works automatically 
 
 ### Torn PDA (Android / iOS)
 1. Open the raw script file:
-   `https://raw.githubusercontent.com/<YOUR-USERNAME>/torn-ranked-war-ledger/main/torn-ranked-war-ledger.user.js`
+   `https://raw.githubusercontent.com/psj-hue/torn-ranked-war-ledger/main/torn-ranked-war-ledger.user.js`
 2. Copy the entire script.
 3. In Torn PDA, go to **Settings → Advanced Browser Settings → Userscripts → Add**.
 4. Paste the script, set Injection Time to **End**, enable **API key substitution**, and save.
